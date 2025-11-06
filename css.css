@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+body {
+  background: #833ab4;
+  transition: background 0.1s ease-in;
+}
+body:hover {
+  background: #111; /* کمی روشن‌تر موقع hover */
+}
+.box-inout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 90%;
+  max-width: 500px;
+  margin: 300px auto;
+  background-color: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+  transition: transform 0.13s ease-in-out;
+  border-radius: 10px;
+}
+
+.box-inout:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+  transform: scale(1.3);
+}
+.box-inout input {
+  width: 100%;
+  border: 0;
+  padding: 10px;
+  font-size: 1.4rem;
+  border-radius: 10px;
+  outline: 0;
+}
+
+.box-inout img {
+  width: 30px;
+}
+
+@media screen and (max-width=540px) {
+  .box-inout:hover {
+    transform: scale(1);
+  }
+}
